@@ -15,7 +15,7 @@ h1,h2,p,ul,ol{margin:0}h1{line-height:1.08;letter-spacing:-.02em;text-wrap:balan
 .topo{background:var(--side);color:var(--sobre)}.topo>*{padding-block:var(--esp-4)}.topo :focus-visible{outline-color:var(--sobre)}
 
 /* abertura: a sala azul do app, com as duas telas saindo por baixo */
-.abre{background:linear-gradient(var(--side) 0 calc(100% - clamp(64px,11vw,150px)),var(--bg) 0);color:var(--sobre)}
+.abre{margin-top:-1px;background:linear-gradient(var(--side) 0 calc(100% - clamp(64px,11vw,150px)),var(--bg) 0);color:var(--sobre)}
 .abre h1{font-size:clamp(36px,5.2vw,62px);max-width:15em;padding-top:clamp(28px,5vw,72px)}
 .abre p{font-size:clamp(17px,1.6vw,20px);color:var(--sobre-2);max-width:34em;margin-top:var(--esp-4);margin-inline:auto;padding-bottom:clamp(32px,4.4vw,56px)}
 .abre h1,.abre p{text-align:center;margin-inline:auto}
@@ -43,5 +43,5 @@ footer{padding-block:var(--esp-6)}footer>div{display:flex;flex-wrap:wrap;gap:var
 @media(max-width:760px){
 .faz,.google>div{grid-template-columns:minmax(0,1fr)}
 .telas{padding:0 0 0 2%;display:flex;justify-content:center}.pc{display:none}.cel{position:static;width:min(74%,300px);border-width:6px;border-radius:30px}
-.abre{background:linear-gradient(var(--side) 0 calc(100% - 180px),var(--bg) 0)}
+.abre{margin-top:-1px;background:linear-gradient(var(--side) 0 calc(100% - 180px),var(--bg) 0)}
 .faz{padding-top:56px}footer span{width:100%}}
