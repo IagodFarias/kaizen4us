@@ -1,0 +1,47 @@
+/* Páginas públicas do Kaizen4Us: início, privacidade e como apagar a conta. As cores e medidas vêm de tokens.css, o mesmo do app. */
+@font-face{font-family:"IBM Plex Sans";font-weight:400;font-display:swap;src:url(../fontes/plex-400.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:600;font-display:swap;src:url(../fontes/plex-600.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:700;font-display:swap;src:url(../fontes/plex-700.woff2) format("woff2")}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--ac);text-underline-offset:.16em}a:focus-visible{outline:var(--foco);outline-offset:3px;border-radius:var(--raio-1)}
+h1,h2,p,ul,ol{margin:0}h1{line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+.faixa{padding-inline:max(5vw,20px)}.faixa>*{max-width:1160px;margin-inline:auto}
+
+/* marca e topo */
+.marca{display:inline-flex;align-items:center;gap:var(--esp-3);min-height:var(--toque);color:var(--sobre);font-size:20px;font-weight:700;text-decoration:none}.marca span span{font-weight:400;color:var(--sobre-2)}.marca img{width:36px;height:36px;border-radius:var(--raio-2)}
+.topo{background:var(--side);color:var(--sobre)}.topo>*{padding-block:var(--esp-4)}.topo :focus-visible{outline-color:var(--sobre)}
+
+/* abertura: a sala azul do app, com as duas telas saindo por baixo */
+.abre{background:linear-gradient(var(--side) 0 calc(100% - clamp(64px,11vw,150px)),var(--bg) 0);color:var(--sobre)}
+.abre h1{font-size:clamp(36px,5.2vw,62px);max-width:15em;padding-top:clamp(28px,5vw,72px)}
+.abre p{font-size:clamp(17px,1.6vw,20px);color:var(--sobre-2);max-width:34em;margin-top:var(--esp-4);margin-inline:auto;padding-bottom:clamp(32px,4.4vw,56px)}
+.abre h1,.abre p{text-align:center;margin-inline:auto}
+.telas{position:relative;padding-right:9%}
+.telas img{display:block;width:100%;height:auto;background:var(--bg)}
+.pc,.cel{display:block}
+.pc{border-radius:clamp(8px,1.2vw,16px);overflow:hidden;box-shadow:0 0 0 1px color-mix(in srgb,var(--sobre) 30%,var(--side)),0 24px 60px light-dark(#0b213340,#0009)}
+.cel{position:absolute;right:0;bottom:-5%;width:21%;border:clamp(3px,.5vw,7px) solid light-dark(#17202b,#2d3743);border-radius:clamp(12px,2.2vw,30px);overflow:hidden;box-shadow:0 18px 44px light-dark(#0b213355,#000b)}
+
+/* o que o app faz */
+.faz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px);padding-block:clamp(72px,9vw,120px) clamp(48px,6vw,80px)}
+h2{font-size:22px;line-height:1.25;font-weight:600}.faz p{color:var(--sf);margin-top:var(--esp-2)}
+
+/* dados do Google */
+.google{background:var(--pn)}.google>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--esp-5) clamp(28px,4vw,56px);padding-block:clamp(48px,6vw,80px)}
+.google h2{font-size:clamp(26px,2.8vw,34px);line-height:1.12;font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+dl{margin:0;display:grid;gap:var(--esp-5)}dt{font-weight:600}dd{margin:var(--esp-1) 0 0;color:var(--sf);max-width:62ch}
+
+footer{padding-block:var(--esp-6)}footer>div{display:flex;flex-wrap:wrap;gap:var(--esp-1) var(--esp-5);align-items:center;font-size:15px;color:var(--sf)}footer a{display:inline-flex;align-items:center;min-height:var(--toque)}footer span{margin-right:auto}
+
+/* páginas de texto */
+.texto{padding-block:clamp(32px,5vw,64px) var(--esp-6)}.texto>*{max-width:680px;margin-inline:auto}
+.texto h1{font-size:clamp(32px,4vw,44px);margin-bottom:var(--esp-4)}.texto h2{margin-top:var(--esp-6);margin-bottom:var(--esp-2)}.texto p,.texto ul,.texto ol{margin-bottom:var(--esp-3)}.texto ul,.texto ol{padding-left:1.3em}.texto li{margin:var(--esp-2) 0}.texto a{overflow-wrap:anywhere}
+
+@media(max-width:760px){
+.faz,.google>div{grid-template-columns:minmax(0,1fr)}
+.telas{padding:0 0 0 2%;display:flex;justify-content:center}.pc{display:none}.cel{position:static;width:min(74%,300px);border-width:6px;border-radius:30px}
+.abre{background:linear-gradient(var(--side) 0 calc(100% - 180px),var(--bg) 0)}
+.faz{padding-top:56px}footer span{width:100%}}

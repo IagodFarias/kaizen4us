@@ -1,0 +1,34 @@
+/* PADRÃO KAIZEN: fonte única das cores e medidas dos dois apps.
+   Este arquivo é igual no Gerência e no app do celular. Mude só em kaizen/padrao/tokens.css e rode ferramentas/copia-padrao.sh.
+   Regras de uso em kaizen/PADRAO.md. */
+:root{color-scheme:light dark;
+/* Superfícies e texto */
+--bg:light-dark(#fff,#11161c);--pn:light-dark(#f5f5f2,#1a2129);--ink:light-dark(#17202b,#e9edf1);--sf:light-dark(#5a6470,#9da8b4);--ln:light-dark(#dfe0db,#2d3743);--sel:light-dark(#e2eef5,#1b3547);
+/* Marca: azul-petróleo */
+--side:light-dark(#10314a,#0b2133);--sala:light-dark(#10314a,#0b2133);--vaga:light-dark(#1b4260,#143349);--ac:light-dark(#12628f,#69b8e6);--acb:light-dark(#12628f,#1c6f9e);
+/* Texto e realces em cima do azul-petróleo e do botão principal: texto, apoio, linha, véu, selecionado */
+--sobre:light-dark(var(--bg),var(--ink));--sobre-2:color-mix(in srgb,var(--sobre) 74%,var(--side));--sobre-ln:color-mix(in srgb,var(--sobre) 22%,var(--side));--sobre-veu:color-mix(in srgb,var(--sobre) 9%,var(--side));--sobre-sel:color-mix(in srgb,var(--sobre) 17%,var(--side));
+/* Borda de campo: 3:1 contra o fundo */
+--borda:color-mix(in srgb,var(--sf) 75%,var(--bg));
+/* Significado: erro e atraso, ofensiva e chama, sucesso */
+--no:light-dark(#b93322,#ff8d7c);--fg:light-dark(#cf5a12,#ff9a52);--fogo:#ff9d57;--ok:light-dark(#1b7a6b,#5cc7b4);
+/* Mapa de calor da ofensiva (1 = pouco, 5 = 6 h ou mais) */
+--h1:light-dark(#fde0c8,#44301f);--h2:light-dark(#fbbd8c,#7a4520);--h3:light-dark(#f7944a,#b4601f);--h4:light-dark(#ea6712,#e87a26);--h5:light-dark(#c94a00,#ffa04a);
+/* Cores de projeto, matéria e espaço */
+--k1:light-dark(#2a5bd7,#7fa6ff);--k2:light-dark(#0c8599,#4cc3d3);--k3:light-dark(#55657a,#a2b1c4);--k4:light-dark(#a63a6b,#e58ab3);--k5:light-dark(#a86a12,#e0b04e);--k6:light-dark(#5b4bc4,#a99cf5);--k7:light-dark(#b8502f,#ec9474);--k8:light-dark(#66752b,#b4c46a);
+/* Etiquetas, com as cores do Notion */
+--n-blue:light-dark(#d3e5ef,#28486c);--n-brown:light-dark(#eee0da,#5e3f30);--n-gray:light-dark(#e3e2e0,#4b4f54);--n-green:light-dark(#dbeddb,#2b593f);--n-orange:light-dark(#fadec9,#7a481d);--n-pink:light-dark(#f5e0e9,#69314c);--n-purple:light-dark(#e8deee,#4c3568);--n-red:light-dark(#ffe2dd,#6e3630);--n-yellow:light-dark(#fdecc8,#75572a);
+/* Espaços (múltiplos de 4) */
+--esp-1:4px;--esp-2:8px;--esp-3:12px;--esp-4:16px;--esp-5:24px;--esp-6:32px;--esp-7:48px;--esp-8:64px;
+/* Cantos */
+--raio-1:4px;--raio-2:8px;--raio-3:12px;--raio-4:16px;--raio-t:999px;
+/* Sombras: 1 = card em repouso, 2 = card sob o cursor ou arrastado, 3 = menu e popover, 4 = janela */
+--sombra-1:0 0 0 1px var(--ln);--sombra-2:0 0 0 1px var(--ln),0 2px 8px light-dark(#17202b14,#0006);--sombra-3:0 0 0 1px var(--ln),0 8px 24px light-dark(#17202b24,#0009);--sombra-4:0 16px 48px light-dark(#17202b33,#000b);
+/* Texto */
+--txt-1:12px;--txt-2:14px;--txt-3:16px;--txt-4:18px;--txt-5:22px;--txt-6:clamp(26px,3.4vw,36px);--txt-num:clamp(44px,9vw,84px);
+/* Movimento */
+--mov-1:120ms;--mov-2:200ms;--mov-3:320ms;--mov-curva:cubic-bezier(.2,.7,.2,1);
+/* Camadas */
+--z-barra:10;--z-menu:30;--z-janela:50;--z-aviso:60;
+/* Toque e foco */
+--toque:44px;--foco:3px solid var(--ac)}
